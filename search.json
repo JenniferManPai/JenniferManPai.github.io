@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jennifer Pai",
+    "section": "",
+    "text": "Jennifer Pai is data analyst specializing in machine learning models.\n\npar(family = \"Palatino\")\nplot(iris, pch = 20, col=\"firebrick\", cex = 0.85)\ntitle(main=\"Iris dataset scatterplot\")"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This is Jennifer’s personal profile. I love cats but cannot live with dogs or any pets. Ice cream is my main staple food.\n\nhist(mtcars$mpg)"
+  }
+]
